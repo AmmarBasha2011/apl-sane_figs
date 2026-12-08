@@ -1,0 +1,20 @@
+{
+  "name": "sane_figs",
+  "package": "sane-figs",
+  "version": "1.0.0",
+  "title": "مكتبة sane_figs للغة APL",
+  "description": "مكتبة sane_figs للغة APL. كلمات عربية للغة APL تلف حزمة sane_figs.",
+  "entry": "sane_figs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sane-figs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sane_figs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sane_figs"
+}
